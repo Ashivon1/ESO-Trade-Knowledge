@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "ESO Trade Knowledge",
+  "version": "0.3.0",
+  "description": "Локальный каталог знаний. Поиск TTC только по нажатию.",
+  "permissions": [
+    "sidePanel"
+  ],
+  "action": {
+    "default_title": "Каталог ESO"
+  },
+  "side_panel": {
+    "default_path": "panel.html"
+  },
+  "background": {
+    "service_worker": "background.js"
+  }
+}
